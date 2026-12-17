@@ -123,11 +123,11 @@
         "nixpkgs-unstable": "nixpkgs-unstable"
       },
       "locked": {
-        "lastModified": 1796602428,
-        "narHash": "sha256-GQ9V5UJkLh3H2MEo44Z44IDhK1laDHe1r6WQoojobRc=",
+        "lastModified": 1797182636,
+        "narHash": "sha256-F28fuMyvvVRt0RY0ZdyzpF/6/HwFLH7ro40JyMEuIBY=",
         "owner": "jpe-nix",
         "repo": "jpe-nix-inputs-pins",
-        "rev": "206948b813fd353eef6c5107ef9a414644a55c7f",
+        "rev": "1e50403be6926c1e129c67ea54e8e7918926c82a",
         "type": "github"
       },
       "original": {
